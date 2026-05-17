@@ -1,0 +1,27 @@
+1) Declare An Array
+2) Add Value into array
+3) Find size of an array
+4) read single value from an array
+5) read multiple vales from an array
+
+
+
+Assignment 
+1) Find Sum of Elements in Array
+a = {1,2,3,4,5}
+sum = 15;
+
+
+2) Print Even and Odd numbers from Array.
+a = {1,2,3,4,5,6}
+Even = 3
+Odd = 3
+
+3) Prime Number
+	Natural Number > 1
+	Which has only 2 factors 1 and itself
+	
+	19=> 1 and 19 => Prime Number
+	28=> 1,2,4,7,14,28, => Not a prime number
+	
+	

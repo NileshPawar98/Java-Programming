@@ -1,0 +1,23 @@
+1 - Check String is palindrome or not 
+
+String s = "MADAM";
+Output: palindrome
+String s="Welcome";
+Output: not palindrome
+
+2 Remove Junk or Special Characters in String
+ex - We?come;
+
+3 how to Remove White Spaces in a string
+ex - We  le c om e
+
+
+4 Count Occurrences of a Character in a String
+
+ex - abcabcabcbbabbcacb
+a=?
+b=?
+c=?
+
+
+5 - Count Words in a String

@@ -1,0 +1,163 @@
+I’ll give you a Day-by-Day 100 Days Plan.
+This will be structured so you know exactly what to do each day, with weekday light study (1–2 hrs) and weekend heavy practice (10 hrs).
+
+📅 100 Days Automation Testing Plan (Day by Day)
+Phase 1 (Day 1–30): Core Java + Manual Testing Basics
+
+Day 1: Java setup, Data types overview + 2 code problems.
+Day 2: Operators (arithmetic, relational) + 2 codes.
+Day 3: Logical + Bitwise operators + 2 codes.
+Day 4: If, if-else, if-else-if ladder + 3 codes.
+Day 5: Loops (for, while, do-while) + 3 codes.
+
+Day 6: Nested if, switch + 2 codes.
+Day 7: Break, continue, return statements + 3 codes.
+Day 8: Arrays (1D) intro + 3 codes.
+Day 9: Arrays (2D) + 2 codes.
+Day 10: String basics + 2 codes.
+
+Day 11: String methods (length, substring, equals) + 3 codes.
+Day 12: String advanced (split, replace, regex) + 2 codes.
+Day 13: Class, Object + 2 codes.
+Day 14: Constructor types + 2 codes.
+Day 15: Inheritance basics + 2 codes.
+
+Day 16: Polymorphism (overloading) + 2 codes.
+Day 17: Polymorphism (overriding) + 2 codes.
+Day 18: Encapsulation (getter/setter) + 2 codes.
+Day 19: Abstraction (abstract class/interface) + 2 codes.
+Day 20: Exception Handling basics + 3 codes.
+
+Day 21: Try-catch-finally + 2 codes.
+Day 22: Throw, throws, custom exceptions + 2 codes.
+Day 23: Collections (List) + 2 codes.
+Day 24: Collections (Set, Map) + 2 codes.
+Day 25: Wrapper classes + 2 codes.
+
+Day 26: File Handling basics + 2 codes.
+Day 27: StringBuffer & StringBuilder + 2 codes.
+Day 28: Manual Testing: SDLC, STLC, Bug life cycle.
+Day 29: Manual Testing: Test Case writing, Defect report practice.
+Day 30: Manual Testing Interview Q&A revision.
+
+Weekend Practice (every Sat–Sun in this phase):
+
+10 Java coding problems (from the week).
+
+Revise Manual Testing questions.
+
+Phase 2 (Day 31–60): Selenium + TestNG + Frameworks
+
+Day 31: Selenium intro, setup, launch browser.
+Day 32: Locators (id, name, className, xpath, css).
+Day 33: WebElement methods (click, sendKeys, getText).
+Day 34: Handling alerts.
+Day 35: Handling frames + windows.
+
+Day 36: Implicit wait.
+Day 37: Explicit wait + Fluent wait.
+Day 38: Dropdown handling (Select class).
+Day 39: Actions class (mouse hover, drag-drop).
+Day 40: Keyboard actions (Keys class).
+
+Day 41: Screenshot handling.
+Day 42: File upload & download automation.
+Day 43: TestNG intro + annotations.
+Day 44: TestNG assertions + reports.
+Day 45: TestNG groups + parallel execution.
+
+Day 46: Data-driven testing (Excel + Apache POI).
+Day 47: Cross-browser testing setup.
+Day 48: Page Object Model intro.
+Day 49: Implement POM in Selenium.
+Day 50: Page Factory usage.
+
+Day 51: Maven project structure.
+Day 52: Log4j logging basics.
+Day 53: Create a sample Selenium + TestNG framework.
+Day 54: Debug & enhance framework.
+Day 55: Revise TestNG + Maven + POM.
+
+Day 56–60: Mini Project → Automate 1 real website (Login → Search → Logout flow using POM + TestNG).
+
+Weekend Practice (every Sat–Sun in this phase):
+
+Hands-on Selenium scripts.
+
+10 practice interview Qs from Selenium + Java.
+
+Work on mini framework project.
+
+Phase 3 (Day 61–80): Frameworks + API Testing + CI/CD
+
+Day 61: Cucumber intro (Gherkin syntax).
+Day 62: Feature files + step definitions.
+Day 63: Hooks + Runner files.
+Day 64: Cucumber with TestNG.
+Day 65: Data-driven testing with Cucumber.
+
+Day 66: Hybrid framework design (POM + TestNG + Cucumber).
+Day 67: Implement hybrid framework.
+Day 68: Add logging + reporting.
+Day 69: Review and debug framework.
+Day 70: Revise Hybrid framework.
+
+Day 71: API Testing with Postman basics.
+Day 72: Collections & environments in Postman.
+Day 73: Rest Assured GET request automation.
+Day 74: Rest Assured POST request automation.
+Day 75: Rest Assured advanced (headers, parameters).
+
+Day 76: Git intro (init, clone, add, commit, push).
+Day 77: Git branching + merging.
+Day 78: Jenkins setup + job creation.
+Day 79: Jenkins pipeline basics.
+Day 80: Jenkins integration with Git + Email notifications.
+
+Weekend Practice (Sat–Sun):
+
+Build Hybrid framework project.
+
+Practice API automation with Rest Assured.
+
+Attempt mock interview coding round.
+
+Phase 4 (Day 81–100): Final Interview Prep + Mocks
+
+Day 81: Revise Java (tricky codes).
+Day 82: Revise OOPs + Collections.
+Day 83: Revise Selenium locators + waits.
+Day 84: Revise TestNG concepts.
+Day 85: Revise POM + Page Factory.
+
+Day 86: Revise Cucumber.
+Day 87: Revise Rest Assured.
+Day 88: Revise Jenkins + Git.
+Day 89: Revise Manual Testing Q&A.
+Day 90: Revise 30 most common interview Q&A.
+
+Day 91: Mock Interview – Java focus.
+Day 92: Mock Interview – Selenium focus.
+Day 93: Mock Interview – Framework design.
+Day 94: Mock Interview – API + Jenkins.
+Day 95: Mock Interview – End-to-End Testing (Manual + Automation).
+
+Day 96–100:
+
+Solve 50 most asked interview questions.
+
+Practice coding + scenarios.
+
+Do 3 full mock interviews with me.
+
+Polish resume + project explanation.
+
+Weekend Practice (Sat–Sun):
+
+Attempt final mock interviews.
+
+Revise all weak areas.
+
+✅ After 100 days → You’ll be interview-ready with confidence in Java, Selenium, Frameworks, API, CI/CD, and Manual Testing Q&A.
+
+Do you want me to prepare this same plan in Excel format (like Day | Topic | Hours | Task | Practice) so you can track daily progress easily?

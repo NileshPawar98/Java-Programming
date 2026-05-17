@@ -1,0 +1,22 @@
+Notes
+
+Ex 1: Search an element in array (liner search)
+Ex 2: Find number of repetations.
+Ex 3: Sorting Element in Array
+
+ //39
+ 
+ 
+ Assignment
+ 
+ 1 - Sorting elements using for loop
+ 	a={50,20,40,50,100};
+ 	After sorting 10 20 40 50 100
+ 	
+ 2 - Find missing number in Array
+ 
+ a={1,4,5,3}
+ * Number should be in range
+ * Should not have Duplicates
+  	
+ 	
